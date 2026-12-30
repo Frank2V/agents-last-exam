@@ -1,0 +1,42 @@
+{
+  "all": {
+    "declared": 995,
+    "expected_values": 1628,
+    "interval_reward": 179,
+    "multiple_metrics": 269,
+    "non_default_solution_reward": 5,
+    "resolved_cases": 1097,
+    "solution_overrides": 11,
+    "solution_with_extra_metrics": 9,
+    "tasks": 113,
+    "untouched_expecting_zero": 111
+  },
+  "new": {
+    "declared": 94,
+    "expected_values": 188,
+    "interval_reward": 0,
+    "multiple_metrics": 0,
+    "non_default_solution_reward": 0,
+    "resolved_cases": 188,
+    "solution_overrides": 0,
+    "solution_with_extra_metrics": 0,
+    "tasks": 94,
+    "untouched_expecting_zero": 94
+  },
+  "rebuilt": {
+    "declared": 901,
+    "expected_values": 1440,
+    "interval_reward": 179,
+    "multiple_metrics": 269,
+    "non_default_solution_reward": 5,
+    "resolved_cases": 909,
+    "solution_overrides": 11,
+    "solution_with_extra_metrics": 9,
+    "tasks": 19,
+    "untouched_expecting_zero": 17
+  },
+  "source": {
+    "manifest_blob": "7fbc9313ee84ce7ca65b46010e135d71548378a4",
+    "tasks_tree": "865d0ddf5df1ac1a890ef0264fb58390785f694d"
+  }
+}
