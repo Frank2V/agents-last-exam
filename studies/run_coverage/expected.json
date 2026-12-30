@@ -1,0 +1,43 @@
+{
+  "extra_attempts": 2,
+  "planned": 4,
+  "states": {
+    "missing": 1,
+    "multiple": 1,
+    "unique": 1,
+    "unscored": 1
+  },
+  "units": [
+    {
+      "attempts": {
+        "nonterminal_or_failed": 1,
+        "scored": 1
+      },
+      "plan_row": 1,
+      "state": "unique"
+    },
+    {
+      "attempts": {},
+      "plan_row": 2,
+      "state": "missing"
+    },
+    {
+      "attempts": {
+        "nonterminal_or_failed": 1
+      },
+      "plan_row": 3,
+      "state": "unscored"
+    },
+    {
+      "attempts": {
+        "scored": 2
+      },
+      "plan_row": 4,
+      "state": "multiple"
+    }
+  ],
+  "unmatched_attempts": {
+    "outside_plan": 1
+  },
+  "with_scored_attempt": 2
+}
