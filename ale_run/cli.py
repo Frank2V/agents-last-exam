@@ -175,6 +175,16 @@ def _unit_already_done(
             continue
         if not isinstance(record, dict) or not isinstance(record.get("task"), dict):
             continue
+        # Directory slugs collapse distinct IDs such as org/model.1 and org-model-1.
+        if "agent" in record or record.get("schema_version") == 2:
+            agent = record.get("agent")
+            if (
+                not isinstance(agent, dict)
+                or agent.get("id") != unit.agent_id
+                or agent.get("class") != unit.agent_spec.class_
+                or (agent.get("model") or "") != (model or "")
+            ):
+                continue
         score = record.get("score")
         if (
             record.get("status") in _RESUME_DONE_STATUSES
