@@ -1,0 +1,14 @@
+{
+  "published_presets": 24,
+  "listed_task_paths": 122,
+  "distinct_planning_keys_at_variant_0": 2928,
+  "distinct_raw_combinations": 2928,
+  "units_retained_for_rerun": {
+    "same": 0,
+    "colliding_id": 0,
+    "colliding_model": 0,
+    "different_harness": 0,
+    "distinct_path": 24
+  },
+  "after_both_models_complete": 0
+}
